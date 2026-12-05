@@ -6,12 +6,15 @@
 
 **Stash** 使用 YAML 配置管理代理节点、策略组和分流规则。在 iPhone 或 iPad 上，导入服务商提供的 Stash 或兼容 Clash 配置后，即可启动 VPN 并按规则选择出口。
 
-| 核对项   | 说明                                                                               |
-| -------- | ---------------------------------------------------------------------------------- |
-| 平台     | 本文以 iPhone 和 iPad 为例；Apple TV、Mac、Android 和 Windows 的下载入口见下方卡片 |
-| 版本范围 | iOS 操作参照官方快速上手指南；Android 为抢先体验版，Windows 为早期版               |
-| 导入格式 | 完整配置使用 Stash 或兼容的 Clash YAML；已有配置也可以单独订阅远程节点列表         |
-| 权限     | iPhone 或 iPad 首次连接需允许添加 VPN 配置；Windows 安装后台服务需要管理员权限     |
+<a name="stash-get-subscription-url"></a>
+
+## 获取订阅地址
+
+登录机场用户中心，打开 **Stash** 或兼容 **Clash** 配置的订阅入口，复制完整配置链接，再[从 URL 导入远程配置](#stash-import-remote-profile)。如果服务商提供的是 YAML 文件，保存后可[从文件导入](#stash-import-local-profile)。
+
+✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+
+按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
 
 <a name="stash-download"></a>
 
@@ -33,6 +36,13 @@
 
 适用于 Windows 11 x64，从官网下载桌面安装包。
 
+| 核对项   | 说明                                                                               |
+| -------- | ---------------------------------------------------------------------------------- |
+| 平台     | 本文以 iPhone 和 iPad 为例；Apple TV、Mac、Android 和 Windows 的下载入口见下方卡片 |
+| 版本范围 | iOS 操作参照官方快速上手指南；Android 为抢先体验版，Windows 为早期版               |
+| 导入格式 | 完整配置使用 Stash 或兼容的 Clash YAML；已有配置也可以单独订阅远程节点列表         |
+| 权限     | iPhone 或 iPad 首次连接需允许添加 VPN 配置；Windows 安装后台服务需要管理员权限     |
+
 <a name="stash-app-store-purchase"></a>
 
 ### 外区 App Store 下载与购买
@@ -44,16 +54,6 @@ Stash 的 iPhone、iPad 和 Apple TV 版在中国大陆 App Store 暂未上架�
 <a name="stash-import-profile"></a>
 
 ## Stash 添加订阅教程
-
-<a name="stash-get-subscription-url"></a>
-
-### 获取订阅地址
-
-✈️ **VPN机场套餐与价格比较** · [比较机场套餐](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
-
-按价格、流量和套餐类型初筛，再进入详情核对线路、解锁与优惠。
-
-登录机场用户中心，找到 **Stash** 或 **Clash** 格式的订阅入口，复制完整配置链接。如果服务商提供的是 YAML 文件，保存后可从「文件」导入。
 
 <a name="stash-import-remote-profile"></a>
 
